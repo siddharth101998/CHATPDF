@@ -1,0 +1,11 @@
+boto3
+awscli
+streamlit
+pypdf
+faiss-cpu
+
+# LangChain split packages (v0.2+)
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
